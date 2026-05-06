@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "emporion": {
+      "command": "poetry",
+      "args": ["run", "emporion-mcp"],
+      "cwd": ".",
+      "env": {
+        "DATABASE_URL": "postgresql+asyncpg://emporion:emporion@localhost:5432/emporion"
+      }
+    }
+  }
+}
