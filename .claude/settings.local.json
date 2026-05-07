@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import mcp; print\\('MCP version:', mcp.__version__ if hasattr\\(mcp, '__version__'\\) else 'unknown'\\); import mcp.server; print\\(dir\\(mcp.server\\)\\)\" 2>&1)",
+      "PowerShell(head -20)"
+    ]
+  }
+}
